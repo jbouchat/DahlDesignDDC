@@ -6,7 +6,7 @@
 //-----------BOARD MCU----------
 //------------------------------
 
-#define BOARDTYPE 0
+#define BOARDTYPE 2
 
 // 0 -> Atmel 32U4 based boards. (Leonardo, Pro Micro, Feather, Teensy 2.0, etc) SAM3X based boards. (Due)
 
@@ -38,7 +38,7 @@
 //------------------------------
 
 //Enable board
-#define USING_CB1 1
+#define USING_CB1 0
 #define USING_CB2 0
 
 //------------------------------
